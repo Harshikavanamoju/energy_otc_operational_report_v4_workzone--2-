@@ -1,0 +1,20 @@
+[
+  {
+    "SalesDocumentItemCategory": "TAN",
+    "SalesDocumentItemCategory_Text": "Standard Item",
+    "ScheduleLineIsAllowed": true,
+    "CostDeterminationIsRequired": false
+  },
+  {
+    "SalesDocumentItemCategory": "TAD",
+    "SalesDocumentItemCategory_Text": "Service",
+    "ScheduleLineIsAllowed": true,
+    "CostDeterminationIsRequired": false
+  },
+  {
+    "SalesDocumentItemCategory": "TANN",
+    "SalesDocumentItemCategory_Text": "Free of Charge",
+    "ScheduleLineIsAllowed": true,
+    "CostDeterminationIsRequired": false
+  }
+]

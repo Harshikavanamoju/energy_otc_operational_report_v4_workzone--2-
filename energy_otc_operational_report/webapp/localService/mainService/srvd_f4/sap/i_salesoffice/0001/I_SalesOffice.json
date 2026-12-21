@@ -1,0 +1,14 @@
+[
+  {
+    "SalesOffice": "1000",
+    "SalesOffice_Text": "Houston Office"
+  },
+  {
+    "SalesOffice": "2000",
+    "SalesOffice_Text": "Calgary Office"
+  },
+  {
+    "SalesOffice": "3000",
+    "SalesOffice_Text": "LA Office"
+  }
+]

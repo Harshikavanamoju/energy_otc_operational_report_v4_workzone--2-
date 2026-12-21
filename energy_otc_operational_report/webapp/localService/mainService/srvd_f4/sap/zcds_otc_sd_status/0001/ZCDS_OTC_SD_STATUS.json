@@ -1,0 +1,14 @@
+[
+  {
+    "open_status": "O",
+    "open_status_description": "Open"
+  },
+  {
+    "open_status": "C",
+    "open_status_description": "Closed"
+  },
+  {
+    "open_status": "P",
+    "open_status_description": "Partially Processed"
+  }
+]

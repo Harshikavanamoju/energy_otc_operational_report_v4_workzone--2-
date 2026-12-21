@@ -1,0 +1,14 @@
+[
+  {
+    "SDDocumentReason": "001",
+    "SDDocumentReason_Text": "Free sample"
+  },
+  {
+    "SDDocumentReason": "002",
+    "SDDocumentReason_Text": "Customer request"
+  },
+  {
+    "SDDocumentReason": "003",
+    "SDDocumentReason_Text": "Replacement"
+  }
+]

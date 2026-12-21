@@ -1,0 +1,37 @@
+[
+  {
+    "Customer": "0010000001",
+    "CustomerName": "Gulf Coast Refining",
+    "CustomerFullName": "Gulf Coast Refining",
+    "BPCustomerName": "Gulf Coast Refining",
+    "BPCustomerFullName": "Gulf Coast Refining"
+  },
+  {
+    "Customer": "0010000002",
+    "CustomerName": "Permian Drilling Co.",
+    "CustomerFullName": "Permian Drilling Co.",
+    "BPCustomerName": "Permian Drilling Co.",
+    "BPCustomerFullName": "Permian Drilling Co."
+  },
+  {
+    "Customer": "0010000003",
+    "CustomerName": "Northern Gas Utilities",
+    "CustomerFullName": "Northern Gas Utilities",
+    "BPCustomerName": "Northern Gas Utilities",
+    "BPCustomerFullName": "Northern Gas Utilities"
+  },
+  {
+    "Customer": "0010000004",
+    "CustomerName": "Pacific Power Partners",
+    "CustomerFullName": "Pacific Power Partners",
+    "BPCustomerName": "Pacific Power Partners",
+    "BPCustomerFullName": "Pacific Power Partners"
+  },
+  {
+    "Customer": "0010000005",
+    "CustomerName": "Alberta Midstream Ltd.",
+    "CustomerFullName": "Alberta Midstream Ltd.",
+    "BPCustomerName": "Alberta Midstream Ltd.",
+    "BPCustomerFullName": "Alberta Midstream Ltd."
+  }
+]

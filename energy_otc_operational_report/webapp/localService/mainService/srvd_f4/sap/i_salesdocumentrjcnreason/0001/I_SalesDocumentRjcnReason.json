@@ -1,0 +1,14 @@
+[
+  {
+    "SalesDocumentRjcnReason": "01",
+    "SalesDocumentRjcnReason_Text": "Delivery date too late"
+  },
+  {
+    "SalesDocumentRjcnReason": "02",
+    "SalesDocumentRjcnReason_Text": "Poor quality"
+  },
+  {
+    "SalesDocumentRjcnReason": "03",
+    "SalesDocumentRjcnReason_Text": "Too expensive"
+  }
+]

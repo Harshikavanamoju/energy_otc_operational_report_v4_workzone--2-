@@ -1,0 +1,10 @@
+[
+  {
+    "DeliveryBlockReason": "01",
+    "DeliveryBlockReasonText": "Credit limit"
+  },
+  {
+    "DeliveryBlockReason": "02",
+    "DeliveryBlockReasonText": "Export papers missing"
+  }
+]

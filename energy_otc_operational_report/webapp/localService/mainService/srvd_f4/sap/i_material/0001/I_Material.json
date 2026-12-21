@@ -1,0 +1,26 @@
+[
+  {
+    "Material": "EN-PMP-1001",
+    "Material_Text": "Centrifugal Pump 50HP"
+  },
+  {
+    "Material": "EN-PMP-1002",
+    "Material_Text": "Submersible Pump 20HP"
+  },
+  {
+    "Material": "EN-VLV-2001",
+    "Material_Text": "Gate Valve 6in"
+  },
+  {
+    "Material": "EN-VLV-2002",
+    "Material_Text": "Ball Valve 2in"
+  },
+  {
+    "Material": "EN-CMP-3001",
+    "Material_Text": "Gas Compressor 200kW"
+  },
+  {
+    "Material": "EN-SRV-9001",
+    "Material_Text": "Field Service Hour"
+  }
+]

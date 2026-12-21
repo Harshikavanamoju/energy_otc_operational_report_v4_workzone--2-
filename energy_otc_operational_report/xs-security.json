@@ -1,0 +1,8 @@
+{
+  "xsappname": "zns-zfotc-energyotcoperationalreport",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of Energy OTC Operational Report",
+  "scopes": [],
+  "attributes": [],
+  "role-templates": []
+}

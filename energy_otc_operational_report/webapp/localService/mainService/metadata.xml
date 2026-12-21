@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd.zui_otcoperationalreport.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="ZC_OPERATIONAL_REPORTType">
+                <Key>
+                    <PropertyRef Name="SalesOrder"/>
+                    <PropertyRef Name="SalesOrderItem"/>
+                    <PropertyRef Name="SubsequentDocument"/>
+                    <PropertyRef Name="SubsequentDocumentItem"/>
+                    <PropertyRef Name="DocumentCategory"/>
+                </Key>
+                <Property Name="SalesOrder" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="SalesOrderItem" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="SubsequentDocument" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="SubsequentDocumentItem" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="DocumentCategory" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="SalesOrganization" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="SalesOrderType" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="DistributionChannel" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="CreationDate" Type="Edm.Date"/>
+                <Property Name="Material" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="SalesOrderItemCategory" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="DeliveryDate" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="OrderQuantity" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3"/>
+                <Property Name="OrderQuantityUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="DeliveryGroup" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="Customer" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="CustomerName" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="CustomerPO" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="ShippingPoint" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="MaterialGroup" Type="Edm.String" Nullable="false" MaxLength="9"/>
+                <Property Name="ProductHierarchy" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="LineItemRejection" Type="Edm.String" Nullable="false" MaxLength="43"/>
+                <Property Name="DeliveryBlockReason" Type="Edm.String" Nullable="false" MaxLength="23"/>
+                <Property Name="LineLevelDeliveryBlock" Type="Edm.String" Nullable="false" MaxLength="23"/>
+                <Property Name="SDProcessStatus" Type="Edm.String" Nullable="false" MaxLength="22"/>
+                <Property Name="LineItemNetPrice" Type="Edm.Decimal" Nullable="false" Precision="11" Scale="variable"/>
+                <Property Name="LineItemNetValue" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="variable"/>
+                <Property Name="NetOrderValue" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="variable"/>
+                <Property Name="currency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="TransactionCurrency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="BOMHeaderPrice" Type="Edm.Double" Nullable="false"/>
+                <Property Name="BOMComponentTotal" Type="Edm.Double" Nullable="false"/>
+                <Property Name="FiscalYearVariant" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="ShippingType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="IncotermsPart1" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="SortZTAP" Type="Edm.Byte" Nullable="false"/>
+                <Property Name="SalesGroup" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="CustomerGroup" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="DelivBlockReasonForSchedLine" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="LineItemRejectionCode" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="GoodsReceiptDate" Type="Edm.Date"/>
+                <Property Name="PurchaseOrder" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="PurchaseOrderItem" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="DeliveryStatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="DeliveryStatusDescription" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="GoodsReceiptQuantity" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="TotalCreditCheckStatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="TotalDeliveryStatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="OrderRelatedBillingStatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="StatusCriticality" Type="Edm.Byte" Nullable="false"/>
+                <Property Name="StatusCriticalityDescription" Type="Edm.String" Nullable="false" MaxLength="31"/>
+                <Property Name="ShipNotBilledStatus" Type="Edm.String" Nullable="false" MaxLength="14"/>
+                <Property Name="ShipNotBilledCriticality" Type="Edm.Byte" Nullable="false"/>
+                <Property Name="SoldTo" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="Region" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="prd_hir" Type="Edm.String" Nullable="false" MaxLength="18"/>
+                <Property Name="CustomerExpectedPrice" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="2"/>
+                <Property Name="DeliveryQty" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="UnconfirmedQty" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3"/>
+                <Property Name="po_type" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="service_render_date" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="ShippedQty" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="2"/>
+                <Property Name="open_status" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="open_status_desc" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="SoldToPartyDescription" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="OrderReasonCode" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="Order_reason" Type="Edm.String" Nullable="false" MaxLength="44"/>
+                <Property Name="created_by" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="Baseunit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="Confirmed_qunatity" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="3"/>
+                <Property Name="Material_Availability_Date" Type="Edm.Date"/>
+                <Property Name="BillingBlock" Type="Edm.String" Nullable="false" MaxLength="23"/>
+                <Property Name="DocumentDate" Type="Edm.Date"/>
+                <Property Name="EtaCustomerDate" Type="Edm.Date"/>
+                <Property Name="EtdDate" Type="Edm.Date"/>
+                <Property Name="GoodsIssueDate" Type="Edm.Date"/>
+                <Property Name="PricingDate" Type="Edm.Date"/>
+                <Property Name="Route" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="StorageLocation" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="OrganizationDivision" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="MrpControllerDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="PurchasingGroupDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="ShipViaSupplier" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="ShipToCountry" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="ShipToParty" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="ConfirmedNetValue" Type="Edm.Decimal" Nullable="false" Precision="15" Scale="variable"/>
+                <Property Name="MaterialByCustomer" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="ProductDescription" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="IncotermsTransferLocation" Type="Edm.String" Nullable="false" MaxLength="28"/>
+                <Property Name="PaymentTermsDisplay" Type="Edm.String" Nullable="false" MaxLength="60"/>
+                <Property Name="UnderlyingPurchaseOrderItem" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="ItemText" Type="Edm.String" Nullable="false" MaxLength="1000"/>
+                <Property Name="PullNumber" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <Property Name="VendorExternalDocument" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="ShippingNotification" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="VendorConfirmation" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="VendorDisplay" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <Property Name="BilledQuantity" Type="Edm.Decimal" Nullable="false" Precision="31" Scale="14"/>
+                <Property Name="BilledQuantityUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="BilledDate" Type="Edm.Date"/>
+                <Property Name="SalesOffice" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="PriceUnitDisplay" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="DocumentAndItemDisplay" Type="Edm.String" Nullable="false" MaxLength="24"/>
+                <Property Name="DocumentCategoryDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="SubsequentDocCreationDate" Type="Edm.Date"/>
+                <Property Name="QuantityDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="ValueDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="MovementTypeDisplay" Type="Edm.String" Nullable="false" MaxLength="60"/>
+                <Property Name="DeliveryAndItemDisplay" Type="Edm.String" Nullable="false" MaxLength="24"/>
+                <Property Name="DeliveryQuantityDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="DocLvlDeliveryDate" Type="Edm.Date"/>
+                <Property Name="BillOfLading" Type="Edm.String" Nullable="false" MaxLength="35"/>
+                <Property Name="RelatedDelivery" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="TrackingNumber" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <Property Name="BillingDocument" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="DocLvlBillingDate" Type="Edm.Date"/>
+                <Property Name="BillingQuantityDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="MaterialDocumentDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="GoodsReceiptQuantityDisplay" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="DocLvlGoodsReceiptDate" Type="Edm.Date"/>
+                <Property Name="AccountingDocument" Type="Edm.String" Nullable="false" MaxLength="10"/>
+            </EntityType>
+            <EntityContainer Name="Container">
+                <EntitySet Name="ZC_OPERATIONAL_REPORT" EntityType="com.sap.gateway.srvd.zui_otcoperationalreport.v0001.ZC_OPERATIONAL_REPORTType"/>
+            </EntityContainer>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrder">
+                <Annotation Term="SAP__common.Label" String="Sales Order"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesdocumentstdvh/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.salesorder'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Sales Doc."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrderItem">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Sales Document Item"/>
+                <Annotation Term="SAP__common.Heading" String="Item"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SubsequentDocument">
+                <Annotation Term="SAP__common.Label" String="Subsequent Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SubsequentDocumentItem">
+                <Annotation Term="SAP__common.Label" String="Subsequent Document Item"/>
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocumentCategory">
+                <Annotation Term="SAP__common.Label" String="Document Category"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrganization">
+                <Annotation Term="SAP__common.Label" String="Sales Organization"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesorganization/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.salesorganization'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="SOrg."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Organization"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrderType">
+                <Annotation Term="SAP__common.Label" String="Sales Order Type"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesdocumenttype/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.salesordertype'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="SaTy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Document Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DistributionChannel">
+                <Annotation Term="SAP__common.Label" String="Distribution Channel"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_distributionchannel/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.distributionchannel'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="DChl"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Distribution Channel"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Plant">
+                <Annotation Term="SAP__common.Label" String="Plant"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_plant/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.plant'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Plnt"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Plant (Own or External)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CreationDate">
+                <Annotation Term="SAP__common.Label" String="Creation Date"/>
+                <Annotation Term="SAP__common.Heading" String="Created On"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Record Creation Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Material">
+                <Annotation Term="SAP__common.Label" String="Material"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_material/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.material'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Material"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Material Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrderItemCategory">
+                <Annotation Term="SAP__common.Label" String="Item Category"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesdocumentitemcategory/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.salesorderitemcategory'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="ItCa"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Document Item Category"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/OrderQuantity">
+                <Annotation Term="SAP__measures.Unit" Path="OrderQuantityUnit"/>
+                <Annotation Term="SAP__common.Label" String="Order Quantity"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Cumulative order quantity in sales units"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/OrderQuantityUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Target Quantity UoM"/>
+                <Annotation Term="SAP__common.Heading" String="UoM"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryGroup">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Delivery Group"/>
+                <Annotation Term="SAP__common.Heading" String="Grp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Delivery Group (Items are delivered together)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Customer">
+                <Annotation Term="SAP__common.Label" String="Sold To Party"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_customer/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.customer'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Sold-to"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sold-to Party"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CustomerPO">
+                <Annotation Term="SAP__common.Label" String="Customer Reference"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/zcds_otc_cust_ref/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.customerpo'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Customer Reference"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Customer Reference"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShippingPoint">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Shipping Point"/>
+                <Annotation Term="SAP__common.Heading" String="ShPt"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Shipping Point / Receiving Point"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MaterialGroup">
+                <Annotation Term="SAP__common.Label" String="Material Group"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_materialgroup/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.materialgroup'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Matl Group"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Material Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ProductHierarchy">
+                <Annotation Term="SAP__common.Label" String="Product Hierarchy"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Product Hierarchy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Product Hierarchy"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineItemRejection">
+                <Annotation Term="SAP__common.Label" String="Line Item Rejection"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryBlockReason">
+                <Annotation Term="SAP__common.Label" String="Header Delivery Block"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineLevelDeliveryBlock">
+                <Annotation Term="SAP__common.Label" String="Line Level Delivery Block"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineItemNetPrice">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="TransactionCurrency"/>
+                <Annotation Term="SAP__common.Label" String="Net Price"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineItemNetValue">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="TransactionCurrency"/>
+                <Annotation Term="SAP__common.Label" String="Net Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Net Value of the Document Item in Document Currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/NetOrderValue">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="currency"/>
+                <Annotation Term="SAP__common.Label" String="Net Value"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Net Value of the Sales Document in Document Currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/currency">
+                <Annotation Term="SAP__common.IsCurrency"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Document Currency"/>
+                <Annotation Term="SAP__common.Heading" String="Crcy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="SD Document Currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/TransactionCurrency">
+                <Annotation Term="SAP__common.IsCurrency"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Label" String="Document Currency"/>
+                <Annotation Term="SAP__common.Heading" String="Crcy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="SD Document Currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/FiscalYearVariant">
+                <Annotation Term="SAP__common.Label" String="CRD Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShippingType">
+                <Annotation Term="SAP__common.Label" String="Deployment Indicator"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="ST"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Shipping Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/IncotermsPart1">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Incoterms"/>
+                <Annotation Term="SAP__common.Heading" String="IncoT"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Incoterms (Part 1)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesGroup">
+                <Annotation Term="SAP__common.Label" String="Sales Group"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="SGrp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CustomerGroup">
+                <Annotation Term="SAP__common.Label" String="Customer Group"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Heading" String="CGrp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Customer Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DelivBlockReasonForSchedLine">
+                <Annotation Term="SAP__common.Label" String="Schedule Line Block"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/zi_deliveryblockreason/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.delivblockreasonforschedline'/$metadata</String>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineItemRejectionCode">
+                <Annotation Term="SAP__common.Label" String="Reason For Rejection"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesdocumentrjcnreason/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.lineitemrejectioncode'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Rj"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Reason for Rejection of Sales Documents"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/GoodsReceiptDate">
+                <Annotation Term="SAP__common.Label" String="GR Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PurchaseOrder">
+                <Annotation Term="SAP__common.Label" String="Purchase Order"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="FollOn Doc"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Subsequent Sales and Distribution Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PurchaseOrderItem">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Label" String="Subsequent Item"/>
+                <Annotation Term="SAP__common.Heading" String="SubsIt"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Subsequent Item of an SD Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryStatus">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Label" String="Delivery Status"/>
+                <Annotation Term="SAP__common.Heading" String="DS"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Delivery Status (Item)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryStatusDescription">
+                <Annotation Term="SAP__common.Label" String="Delivery Status"/>
+                <Annotation Term="SAP__common.Heading" String="Description"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Status Description"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/GoodsReceiptQuantity">
+                <Annotation Term="SAP__common.Label" String="GR Quantity"/>
+                <Annotation Term="SAP__measures.Unit" Path="OrderQuantityUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/TotalCreditCheckStatus">
+                <Annotation Term="SAP__common.Label" String="Credit Status"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="OvCS"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Overall Status of Credit Checks"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/TotalDeliveryStatus">
+                <Annotation Term="SAP__common.Label" String="Billing Status (Order-Related)"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="DS"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Overall Delivery Status (Item)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/OrderRelatedBillingStatus">
+                <Annotation Term="SAP__common.Label" String="Billing Status"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Order-Related Billing Status (Item)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShipNotBilledStatus">
+                <Annotation Term="SAP__common.Label" String="Ship Not Billed?"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SoldTo">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/zcds_otc_sd_sold_to_party/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.soldto'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Label" String="Sold-to Party"/>
+                <Annotation Term="SAP__common.Heading" String="Sold-to"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Region">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Region"/>
+                <Annotation Term="SAP__common.Heading" String="Rg"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Region (State, Province, County)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/prd_hir">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Product Hierarchy"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryQty">
+                <Annotation Term="SAP__measures.Unit" Path="OrderQuantityUnit"/>
+                <Annotation Term="SAP__common.Label" String="Delivery Quantity"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Actual quantity delivered (in sales units)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/UnconfirmedQty">
+                <Annotation Term="SAP__measures.Unit" Path="OrderQuantityUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/po_type">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Purchase Order Type"/>
+                <Annotation Term="SAP__common.Heading" String="POtyp"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Customer Purchase Order Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/open_status">
+                <Annotation Term="SAP__common.Label" String="Order Status"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/zcds_otc_sd_status/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.open_status'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="OS"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Overall Processing Status (Item)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/OrderReasonCode">
+                <Annotation Term="SAP__common.Label" String="Order Reason"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_sddocumentreason/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.orderreasoncode'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="OrdRs"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Order Reason (Reason for the Business Transaction)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Order_reason">
+                <Annotation Term="SAP__common.Label" String="Order Reason Description"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/created_by">
+                <Annotation Term="SAP__common.Label" String="Created By"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/zcds_otc_created_by_vh/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.created_by'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Created By"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Name of Person Responsible for Creating the Object"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Baseunit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Sales Unit"/>
+                <Annotation Term="SAP__common.Heading" String="SU"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Confirmed_qunatity">
+                <Annotation Term="SAP__measures.Unit" Path="Baseunit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Material_Availability_Date">
+                <Annotation Term="SAP__common.Label" String="Material Availability Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocumentDate">
+                <Annotation Term="SAP__common.Label" String="Document Date"/>
+                <Annotation Term="SAP__common.Heading" String="Doc. Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Document Date (Date Received/Sent)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/EtaCustomerDate">
+                <Annotation Term="SAP__common.Label" String="ETA Customer Date"/>
+                <Annotation Term="SAP__common.Heading" String="Deliv. Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Schedule Line Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/EtdDate">
+                <Annotation Term="SAP__common.Label" String="ETD Date"/>
+                <Annotation Term="SAP__common.Heading" String="GI Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Goods Issue Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/GoodsIssueDate">
+                <Annotation Term="SAP__common.Label" String="Goods Issue Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PricingDate">
+                <Annotation Term="SAP__common.Label" String="Pricing Date"/>
+                <Annotation Term="SAP__common.Heading" String="Pricing Dt"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Date for Pricing and Exchange Rate"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Route">
+                <Annotation Term="SAP__common.Label" String="Route"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Route"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Route"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/StorageLocation">
+                <Annotation Term="SAP__common.Label" String="Storage Location"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_storagelocation/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.storagelocation'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Storage Location"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Storage Location"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/OrganizationDivision">
+                <Annotation Term="SAP__common.Label" String="Division"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Dv"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Division"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MrpControllerDisplay">
+                <Annotation Term="SAP__common.Label" String="MRP Controller"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PurchasingGroupDisplay">
+                <Annotation Term="SAP__common.Label" String="Purchasing Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShipViaSupplier">
+                <Annotation Term="SAP__common.Label" String="Ship Via"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Supplier"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Account Number of Supplier"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShipToCountry">
+                <Annotation Term="SAP__common.Label" String="Ship-To Country"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="C/R"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Country/Region Key"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShipToParty">
+                <Annotation Term="SAP__common.Label" String="Ship-To Party"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Customer"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Customer Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ConfirmedNetValue">
+                <Annotation Term="SAP__common.Label" String="Confirmed Net Value"/>
+                <Annotation Term="SAP__measures.ISOCurrency" Path="currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MaterialByCustomer">
+                <Annotation Term="SAP__common.Label" String="Customer Material Number"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Customer Material Number"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Material Number Used by Customer"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ProductDescription">
+                <Annotation Term="SAP__common.Label" String="Material Description"/>
+                <Annotation Term="SAP__common.Heading" String="Product Description"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Product Description"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/IncotermsTransferLocation">
+                <Annotation Term="SAP__common.Label" String="Incoterms Location"/>
+                <Annotation Term="SAP__common.Heading" String="Inco. 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Incoterms (Part 2)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PaymentTermsDisplay">
+                <Annotation Term="SAP__common.Label" String="Payment Terms"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/UnderlyingPurchaseOrderItem">
+                <Annotation Term="SAP__common.Label" String="Customer PO Item"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="POItem"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Item Number of the Underlying Purchase Order"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ItemText">
+                <Annotation Term="SAP__common.Label" String="Item Text"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PullNumber">
+                <Annotation Term="SAP__common.Label" String="Pull Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/VendorExternalDocument">
+                <Annotation Term="SAP__common.Label" String="External Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ShippingNotification">
+                <Annotation Term="SAP__common.Label" String="Shipping Notification"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/VendorConfirmation">
+                <Annotation Term="SAP__common.Label" String="Vendor Confirmation Date / Quantity"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/VendorDisplay">
+                <Annotation Term="SAP__common.Label" String="Vendor Number and Name"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BilledQuantity">
+                <Annotation Term="SAP__common.Label" String="Billed Quantity"/>
+                <Annotation Term="SAP__measures.Unit" Path="BilledQuantityUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BilledQuantityUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__UI.Hidden"/>
+                <Annotation Term="SAP__common.Label" String="Target Quantity UoM"/>
+                <Annotation Term="SAP__common.Heading" String="UoM"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BilledDate">
+                <Annotation Term="SAP__common.Label" String="Billing Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOffice">
+                <Annotation Term="SAP__common.Label" String="Sales Office"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_salesoffice/0001;ps='srvd-zui_otcoperationalreport-0001';va='com.sap.gateway.srvd.zui_otcoperationalreport.v0001.et-zc_operational_report.salesoffice'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="SOff."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Sales Office"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/PriceUnitDisplay">
+                <Annotation Term="SAP__common.Label" String="Price Unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocumentAndItemDisplay">
+                <Annotation Term="SAP__common.Label" String="Subsequent Document and Item"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocumentCategoryDisplay">
+                <Annotation Term="SAP__common.Label" String="Document Category (code and text)"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SubsequentDocCreationDate">
+                <Annotation Term="SAP__common.Label" String="Subsequent Document Created On"/>
+                <Annotation Term="SAP__common.Heading" String="Created On"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Record Creation Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/QuantityDisplay">
+                <Annotation Term="SAP__common.Label" String="Quantity and Unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ValueDisplay">
+                <Annotation Term="SAP__common.Label" String="Reference Value and Currency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MovementTypeDisplay">
+                <Annotation Term="SAP__common.Label" String="Movement Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryAndItemDisplay">
+                <Annotation Term="SAP__common.Label" String="Delivery Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DeliveryQuantityDisplay">
+                <Annotation Term="SAP__common.Label" String="Delivery Quantity"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocLvlDeliveryDate">
+                <Annotation Term="SAP__common.Label" String="Delivery Date"/>
+                <Annotation Term="SAP__common.Heading" String="Doc. Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Document Date in Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BillOfLading">
+                <Annotation Term="SAP__common.Label" String="Bill of Lading"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Bill of Lading"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Bill of Lading"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/TrackingNumber">
+                <Annotation Term="SAP__common.Label" String="Tracking Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BillingDocument">
+                <Annotation Term="SAP__common.Label" String="Billing Document Number"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Bill. Doc."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Billing Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocLvlBillingDate">
+                <Annotation Term="SAP__common.Label" String="Billing Date (document)"/>
+                <Annotation Term="SAP__common.Heading" String="Billing Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Billing Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BillingQuantityDisplay">
+                <Annotation Term="SAP__common.Label" String="Billing Quantity"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MaterialDocumentDisplay">
+                <Annotation Term="SAP__common.Label" String="Material Document Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/GoodsReceiptQuantityDisplay">
+                <Annotation Term="SAP__common.Label" String="Goods Receipt Quantity"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocLvlGoodsReceiptDate">
+                <Annotation Term="SAP__common.Label" String="Goods Receipt Date"/>
+                <Annotation Term="SAP__common.Heading" String="Pstng Date"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Posting Date in the Document"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/AccountingDocument">
+                <Annotation Term="SAP__common.Label" String="Accounting Document Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType">
+                <Annotation Term="SAP__common.Label" String="OTC Operational Report"/>
+                <Annotation Term="SAP__UI.LineItem">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BOMHeaderPrice"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BOMComponentTotal"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="FiscalYearVariant"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryStatusDescription"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsReceiptQuantity"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="TotalCreditCheckStatus"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="TotalDeliveryStatus"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="OrderRelatedBillingStatus"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipNotBilledStatus"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocumentDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="EtdDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsIssueDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="PricingDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="Route"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="StorageLocation"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="OrganizationDivision"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="MrpControllerDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="PurchasingGroupDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipViaSupplier"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipToCountry"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipToParty"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ConfirmedNetValue"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="MaterialByCustomer"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ProductDescription"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="IncotermsTransferLocation"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="PaymentTermsDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="UnderlyingPurchaseOrderItem"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ItemText"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="PullNumber"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="VendorExternalDocument"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ShippingNotification"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="VendorConfirmation"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="VendorDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BilledQuantity"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BilledDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOffice"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="PriceUnitDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocumentAndItemDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocumentCategoryDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="SubsequentDocCreationDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="QuantityDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="ValueDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="MovementTypeDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryAndItemDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryQuantityDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocLvlDeliveryDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BillOfLading"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="TrackingNumber"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BillingDocument"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocLvlBillingDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="BillingQuantityDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="MaterialDocumentDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsReceiptQuantityDisplay"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="DocLvlGoodsReceiptDate"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Value" Path="AccountingDocument"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>CreationDate</PropertyPath>
+                        <PropertyPath>SalesOrder</PropertyPath>
+                        <PropertyPath>SalesOrganization</PropertyPath>
+                        <PropertyPath>created_by</PropertyPath>
+                        <PropertyPath>open_status</PropertyPath>
+                        <PropertyPath>OrderReasonCode</PropertyPath>
+                        <PropertyPath>SalesOrderType</PropertyPath>
+                        <PropertyPath>DistributionChannel</PropertyPath>
+                        <PropertyPath>Customer</PropertyPath>
+                        <PropertyPath>Material</PropertyPath>
+                        <PropertyPath>MaterialGroup</PropertyPath>
+                        <PropertyPath>Plant</PropertyPath>
+                        <PropertyPath>CustomerPO</PropertyPath>
+                        <PropertyPath>LineItemRejectionCode</PropertyPath>
+                        <PropertyPath>DelivBlockReasonForSchedLine</PropertyPath>
+                        <PropertyPath>SalesOffice</PropertyPath>
+                        <PropertyPath>ProductHierarchy</PropertyPath>
+                        <PropertyPath>DocumentDate</PropertyPath>
+                        <PropertyPath>EtaCustomerDate</PropertyPath>
+                        <PropertyPath>EtdDate</PropertyPath>
+                        <PropertyPath>Material_Availability_Date</PropertyPath>
+                        <PropertyPath>GoodsIssueDate</PropertyPath>
+                        <PropertyPath>BilledDate</PropertyPath>
+                        <PropertyPath>TotalCreditCheckStatus</PropertyPath>
+                        <PropertyPath>StorageLocation</PropertyPath>
+                        <PropertyPath>SalesOrderItemCategory</PropertyPath>
+                        <PropertyPath>SubsequentDocument</PropertyPath>
+                        <PropertyPath>SubsequentDocCreationDate</PropertyPath>
+                        <PropertyPath>DocumentCategory</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZC_OPERATIONAL_REPORT">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="NonFilterableProperties">
+                            <Collection>
+                                <PropertyPath>ItemText</PropertyPath>
+                                <PropertyPath>PullNumber</PropertyPath>
+                                <PropertyPath>TrackingNumber</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SortRestrictions">
+                    <Record>
+                        <PropertyValue Property="NonSortableProperties">
+                            <Collection>
+                                <PropertyPath>ItemText</PropertyPath>
+                                <PropertyPath>PullNumber</PropertyPath>
+                                <PropertyPath>TrackingNumber</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__core.OptimisticConcurrency">
+                    <Collection/>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__CodeList.CurrencyCodes">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="CollectionPath" String="Currencies"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__CodeList.UnitsOfMeasure">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="CollectionPath" String="UnitsOfMeasure"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__aggregation.ApplySupported">
+                    <Record>
+                        <PropertyValue Property="Transformations">
+                            <Collection>
+                                <String>aggregate</String>
+                                <String>groupby</String>
+                                <String>filter</String>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="Rollup" EnumMember="SAP__aggregation.RollupType/None"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="20000"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="20000"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/RelatedDelivery">
+                <Annotation Term="SAP__UI.Hidden"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CustomerName">
+                <Annotation Term="SAP__common.Label" String="Name"/>
+                <Annotation Term="SAP__common.Heading" String="Name 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Name 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/open_status_desc">
+                <Annotation Term="SAP__common.Label" String="Description"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Status Description"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SoldToPartyDescription">
+                <Annotation Term="SAP__common.Label" String="Name"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Name 1"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

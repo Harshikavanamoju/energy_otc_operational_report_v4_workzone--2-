@@ -1,0 +1,17 @@
+[
+  {
+    "DistributionChannel": "10",
+    "DistributionChannel_Text": "Direct Sales",
+    "DistributionChannelOID": ""
+  },
+  {
+    "DistributionChannel": "20",
+    "DistributionChannel_Text": "Distributor",
+    "DistributionChannelOID": ""
+  },
+  {
+    "DistributionChannel": "30",
+    "DistributionChannel_Text": "Service",
+    "DistributionChannelOID": ""
+  }
+]

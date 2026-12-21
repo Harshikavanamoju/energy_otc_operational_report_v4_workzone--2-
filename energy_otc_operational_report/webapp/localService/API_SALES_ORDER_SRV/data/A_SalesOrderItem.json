@@ -1,0 +1,346 @@
+[
+  {
+    "SalesOrder": "0001000101",
+    "SalesOrderItem": "000010",
+    "Material": "EN-CMP-3001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000102",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000103",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000104",
+    "SalesOrderItem": "000010",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "40.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000104",
+    "SalesOrderItem": "000020",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "3.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000104",
+    "SalesOrderItem": "000030",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000105",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000105",
+    "SalesOrderItem": "000020",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "40.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000105",
+    "SalesOrderItem": "000030",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000106",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "3.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000107",
+    "SalesOrderItem": "000010",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "8.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000107",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000107",
+    "SalesOrderItem": "000030",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000108",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000109",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000109",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000110",
+    "SalesOrderItem": "000010",
+    "Material": "EN-CMP-3001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000111",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000111",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "3.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000111",
+    "SalesOrderItem": "000030",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000112",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000113",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000113",
+    "SalesOrderItem": "000020",
+    "Material": "EN-CMP-3001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000113",
+    "SalesOrderItem": "000030",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000114",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000115",
+    "SalesOrderItem": "000010",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "40.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000115",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000116",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000116",
+    "SalesOrderItem": "000020",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "25.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000116",
+    "SalesOrderItem": "000030",
+    "Material": "EN-CMP-3001",
+    "ProductionPlant": "1300",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000117",
+    "SalesOrderItem": "000010",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "40.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000117",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000117",
+    "SalesOrderItem": "000030",
+    "Material": "EN-SRV-9001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "40.000",
+    "RequestedQuantityUnit": "H"
+  },
+  {
+    "SalesOrder": "0001000118",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000118",
+    "SalesOrderItem": "000020",
+    "Material": "EN-CMP-3001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000119",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000120",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "1.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000120",
+    "SalesOrderItem": "000020",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000121",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2001",
+    "ProductionPlant": "1100",
+    "RequestedQuantity": "5.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000122",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "1200",
+    "RequestedQuantity": "2.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000123",
+    "SalesOrderItem": "000010",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000123",
+    "SalesOrderItem": "000020",
+    "Material": "EN-PMP-1001",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "10.000",
+    "RequestedQuantityUnit": "EA"
+  },
+  {
+    "SalesOrder": "0001000124",
+    "SalesOrderItem": "000010",
+    "Material": "EN-VLV-2002",
+    "ProductionPlant": "2100",
+    "RequestedQuantity": "3.000",
+    "RequestedQuantityUnit": "EA"
+  }
+]

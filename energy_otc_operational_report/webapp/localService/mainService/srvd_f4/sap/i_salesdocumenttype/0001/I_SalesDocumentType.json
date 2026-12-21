@@ -1,0 +1,22 @@
+[
+  {
+    "SalesDocumentType": "OR",
+    "SalesDocumentType_Text": "Standard Order",
+    "SDDocumentCategory": "C"
+  },
+  {
+    "SalesDocumentType": "ZOR",
+    "SalesDocumentType_Text": "Energy Order",
+    "SDDocumentCategory": "C"
+  },
+  {
+    "SalesDocumentType": "ZRUS",
+    "SalesDocumentType_Text": "Rush Order",
+    "SDDocumentCategory": "C"
+  },
+  {
+    "SalesDocumentType": "CR",
+    "SalesDocumentType_Text": "Credit Memo Req.",
+    "SDDocumentCategory": "C"
+  }
+]

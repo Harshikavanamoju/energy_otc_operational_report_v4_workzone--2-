@@ -1,0 +1,241 @@
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "zns.zfotc.energyotcoperationalreport",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "1.0.0"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.34.0",
+      "toolsId": "d2eb1eb3-e6da-43dd-8897-e7efa42b4c42"
+    },
+    "dataSources": {
+      "annotation": {
+        "type": "ODataAnnotation",
+        "uri": "annotations/annotation.xml",
+        "settings": {
+          "localUri": "annotations/annotation.xml"
+        }
+      },
+      "mainService": {
+        "uri": "/sap/opu/odata4/sap/zui_otcoperationalreport_o4/srvd/sap/zui_otcoperationalreport/0001/",
+        "type": "OData",
+        "settings": {
+          "annotations": [
+            "annotation"
+          ],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "4.0"
+        }
+      },
+      "API_SALES_ORDER_SRV": {
+        "uri": "/sap/opu/odata/sap/API_SALES_ORDER_SRV/",
+        "type": "OData",
+        "settings": {
+          "localUri": "localService/API_SALES_ORDER_SRV/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "EnergyOTCReport-display": {
+          "semanticObject": "EnergyOTCReport",
+          "action": "display",
+          "title": "{{flpTitle}}",
+          "subTitle": "{{flpSubtitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.120.14",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {},
+        "sap.ui.table": {},
+        "sap.ui.export": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "zns.zfotc.energyotcoperationalreport.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      },
+      "API_SALES_ORDER_SRV": {
+        "dataSource": "API_SALES_ORDER_SRV",
+        "preload": false,
+        "settings": {
+          "defaultBindingMode": "TwoWay",
+          "defaultCountMode": "None",
+          "useBatch": true,
+          "defaultUpdateMethod": "MERGE"
+        }
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "ZC_OPERATIONAL_REPORTList",
+          "target": "ZC_OPERATIONAL_REPORTList"
+        },
+        {
+          "pattern": "ZC_OPERATIONAL_REPORT({key}):?query:",
+          "name": "ZC_OPERATIONAL_REPORTObjectPage",
+          "target": "ZC_OPERATIONAL_REPORTObjectPage"
+        }
+      ],
+      "targets": {
+        "ZC_OPERATIONAL_REPORTList": {
+          "type": "Component",
+          "id": "ZC_OPERATIONAL_REPORTList",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/ZC_OPERATIONAL_REPORT",
+              "variantManagement": "Page",
+              "navigation": {
+                "ZC_OPERATIONAL_REPORT": {
+                  "detail": {
+                    "route": "ZC_OPERATIONAL_REPORTObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "GridTable",
+                    "selectionMode": "Multi",
+                    "enableExport": true,
+                    "enableFullScreen": true
+                  },
+                  "actions": {
+                    "Subtotal": {
+                      "press": "zns.zfotc.energyotcoperationalreport.ext.controller.CustomActions.onSubtotal",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": false,
+                      "text": "{i18n>subtotal}"
+                    },
+                    "UpdatePlants": {
+                      "press": "zns.zfotc.energyotcoperationalreport.ext.controller.CustomActions.onUpdatePlant",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "{i18n>updatePlants}"
+                    }
+                  }
+                },
+                "@com.sap.vocabularies.UI.v1.SelectionFields": {
+                  "useSemanticDateRange": true,
+                  "filterFields": {
+                    "CreationDate": {
+                      "settings": {
+                        "defaultValues": [
+                          {
+                            "operator": "TODAYFROMTO",
+                            "values": [
+                              183,
+                              0
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              },
+              "initialLoad": "Disabled"
+            }
+          }
+        },
+        "ZC_OPERATIONAL_REPORTObjectPage": {
+          "type": "Component",
+          "id": "ZC_OPERATIONAL_REPORTObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/ZC_OPERATIONAL_REPORT"
+            }
+          }
+        }
+      }
+    },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {
+          "sap.fe.templates.ListReport.ListReportController": {
+            "controllerName": "zns.zfotc.energyotcoperationalreport.ext.controller.ListReportExt"
+          }
+        }
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  },
+  "sap.fe": {
+    "app": {
+      "enableLazyLoading": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "zns-zfotc-energyotc"
+  }
+}

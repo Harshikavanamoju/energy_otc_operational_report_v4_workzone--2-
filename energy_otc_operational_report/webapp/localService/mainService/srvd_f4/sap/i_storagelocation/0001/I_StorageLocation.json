@@ -1,0 +1,44 @@
+[
+  {
+    "Plant": "1100",
+    "StorageLocation": "0001",
+    "StorageLocationName": "Main Warehouse",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  },
+  {
+    "Plant": "1100",
+    "StorageLocation": "0002",
+    "StorageLocationName": "Spare Parts",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  },
+  {
+    "Plant": "1200",
+    "StorageLocation": "0001",
+    "StorageLocationName": "Main Warehouse",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  },
+  {
+    "Plant": "2100",
+    "StorageLocation": "0001",
+    "StorageLocationName": "Main Warehouse",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  },
+  {
+    "Plant": "2100",
+    "StorageLocation": "0005",
+    "StorageLocationName": "Yard",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  },
+  {
+    "Plant": "1300",
+    "StorageLocation": "0001",
+    "StorageLocationName": "Main Warehouse",
+    "IsStorLocAuthznCheckActive": false,
+    "HandlingUnitIsRequired": false
+  }
+]

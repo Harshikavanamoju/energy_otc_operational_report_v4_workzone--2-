@@ -1,0 +1,98 @@
+_schema-version: "3.2"
+ID: zns-zfotc-energyotcoperationalreport
+description: Energy OTC Operational Report (SAP Build Work Zone, managed approuter)
+version: 1.0.0
+parameters:
+  enable-parallel-deployments: true
+  deploy_mode: html5-repo
+build-parameters:
+  before-all:
+    - builder: custom
+      commands:
+        - npm ci
+modules:
+  - name: zns-zfotc-energyotcoperationalreport-destination-content
+    type: com.sap.application.content
+    requires:
+      - name: zns-zfotc-energyotcoperationalreport-destination-service
+        parameters:
+          content-target: true
+      - name: zns-zfotc-energyotcoperationalreport-repo-host
+        parameters:
+          service-key:
+            name: zns-zfotc-energyotcoperationalreport-repo-host-key
+      - name: zns-zfotc-energyotcoperationalreport-uaa
+        parameters:
+          service-key:
+            name: zns-zfotc-energyotcoperationalreport-uaa-key
+    parameters:
+      content:
+        instance:
+          destinations:
+            - Name: zns_zfotc_energyotc_html_repo_host
+              ServiceInstanceName: zns-zfotc-energyotcoperationalreport-html5-srv
+              ServiceKeyName: zns-zfotc-energyotcoperationalreport-repo-host-key
+              sap.cloud.service: zns-zfotc-energyotc
+            - Authentication: OAuth2UserTokenExchange
+              Name: zns_zfotc_energyotc_uaa
+              ServiceInstanceName: zns-zfotc-energyotcoperationalreport-xsuaa-srv
+              ServiceKeyName: zns-zfotc-energyotcoperationalreport-uaa-key
+              sap.cloud.service: zns-zfotc-energyotc
+          existing_destinations_policy: update
+    build-parameters:
+      no-source: true
+  - name: zns-zfotc-energyotcoperationalreport-app-content
+    type: com.sap.application.content
+    path: .
+    requires:
+      - name: zns-zfotc-energyotcoperationalreport-repo-host
+        parameters:
+          content-target: true
+    build-parameters:
+      build-result: resources
+      requires:
+        - artifacts:
+            - znszfotcenergyotcoperationalreport.zip
+          name: znszfotcenergyotcoperationalreport
+          target-path: resources/
+  - name: znszfotcenergyotcoperationalreport
+    type: html5
+    path: .
+    build-parameters:
+      build-result: dist
+      builder: custom
+      commands:
+        - npm run build:cf
+      supported-platforms: []
+resources:
+  - name: zns-zfotc-energyotcoperationalreport-destination-service
+    type: org.cloudfoundry.managed-service
+    parameters:
+      config:
+        HTML5Runtime_enabled: true
+        init_data:
+          instance:
+            destinations:
+              - Authentication: NoAuthentication
+                Name: ui5
+                ProxyType: Internet
+                Type: HTTP
+                URL: https://ui5.sap.com
+            existing_destinations_policy: update
+        version: 1.0.0
+      service: destination
+      service-name: zns-zfotc-energyotcoperationalreport-destination-service
+      service-plan: lite
+  - name: zns-zfotc-energyotcoperationalreport-uaa
+    type: org.cloudfoundry.managed-service
+    parameters:
+      path: ./xs-security.json
+      service: xsuaa
+      service-name: zns-zfotc-energyotcoperationalreport-xsuaa-srv
+      service-plan: application
+  - name: zns-zfotc-energyotcoperationalreport-repo-host
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: html5-apps-repo
+      service-name: zns-zfotc-energyotcoperationalreport-html5-srv
+      service-plan: app-host

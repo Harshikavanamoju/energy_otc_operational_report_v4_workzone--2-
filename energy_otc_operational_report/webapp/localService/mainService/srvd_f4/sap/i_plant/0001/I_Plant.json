@@ -1,0 +1,22 @@
+[
+  {
+    "Plant": "1100",
+    "PlantName": "Houston Plant",
+    "SalesOrganization": "1010"
+  },
+  {
+    "Plant": "1200",
+    "PlantName": "Tulsa Plant",
+    "SalesOrganization": "1010"
+  },
+  {
+    "Plant": "2100",
+    "PlantName": "Calgary Plant",
+    "SalesOrganization": "2010"
+  },
+  {
+    "Plant": "1300",
+    "PlantName": "Bakersfield Plant",
+    "SalesOrganization": "1020"
+  }
+]

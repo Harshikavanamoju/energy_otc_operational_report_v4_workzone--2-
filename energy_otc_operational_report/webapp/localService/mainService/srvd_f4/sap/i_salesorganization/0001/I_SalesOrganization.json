@@ -1,0 +1,26 @@
+[
+  {
+    "SalesOrganization": "1010",
+    "SalesOrganization_Text": "Energy US East",
+    "SalesOrganizationCurrency": "USD",
+    "CompanyCode": "1000",
+    "IntercompanyBillingCustomer": "",
+    "AddressID": ""
+  },
+  {
+    "SalesOrganization": "1020",
+    "SalesOrganization_Text": "Energy US West",
+    "SalesOrganizationCurrency": "USD",
+    "CompanyCode": "1000",
+    "IntercompanyBillingCustomer": "",
+    "AddressID": ""
+  },
+  {
+    "SalesOrganization": "2010",
+    "SalesOrganization_Text": "Energy Canada",
+    "SalesOrganizationCurrency": "CAD",
+    "CompanyCode": "2000",
+    "IntercompanyBillingCustomer": "",
+    "AddressID": ""
+  }
+]

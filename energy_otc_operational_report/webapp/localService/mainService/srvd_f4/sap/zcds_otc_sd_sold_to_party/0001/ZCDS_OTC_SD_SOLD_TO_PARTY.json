@@ -1,0 +1,22 @@
+[
+  {
+    "SoldToParty": "0010000001",
+    "SoldToPartyDescription": "Gulf Coast Refining"
+  },
+  {
+    "SoldToParty": "0010000002",
+    "SoldToPartyDescription": "Permian Drilling Co."
+  },
+  {
+    "SoldToParty": "0010000003",
+    "SoldToPartyDescription": "Northern Gas Utilities"
+  },
+  {
+    "SoldToParty": "0010000004",
+    "SoldToPartyDescription": "Pacific Power Partners"
+  },
+  {
+    "SoldToParty": "0010000005",
+    "SoldToPartyDescription": "Alberta Midstream Ltd."
+  }
+]

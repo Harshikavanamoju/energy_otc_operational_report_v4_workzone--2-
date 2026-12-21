@@ -1,0 +1,18 @@
+[
+  {
+    "MaterialGroup": "PUMP",
+    "MaterialGroup_Text": "Pumps"
+  },
+  {
+    "MaterialGroup": "VALVE",
+    "MaterialGroup_Text": "Valves"
+  },
+  {
+    "MaterialGroup": "COMP",
+    "MaterialGroup_Text": "Compressors"
+  },
+  {
+    "MaterialGroup": "SERV",
+    "MaterialGroup_Text": "Services"
+  }
+]
